@@ -1,0 +1,28 @@
+# Archivos de configuración con credenciales (mantener database.example.php)
+config/database.php
+!config/database.example.php
+
+# Archivos subidos por usuarios
+uploads/tareas/*
+uploads/entregas/*
+!uploads/tareas/.gitkeep
+!uploads/entregas/.gitkeep
+
+# Logs
+*.log
+database/scripts/*_log.txt
+database/scripts/output.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporales
+*.tmp
+*.temp
