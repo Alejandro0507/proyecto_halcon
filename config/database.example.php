@@ -1,3 +1,4 @@
+
 <?php
 /**
  * Configuración de Base de Datos - Alerta Halcón
@@ -66,3 +67,4 @@ class Database {
 function getDB() {
     return Database::getInstance()->getConnection();
 }
+<?php

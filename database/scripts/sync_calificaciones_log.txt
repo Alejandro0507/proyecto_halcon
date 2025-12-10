@@ -1,0 +1,9 @@
+Resultado
+Sincronización completada
+nombre	apellidos	clase	calificacion_final	estatus
+María	López Hernández	Programación Web	NULL	Pendiente
+María	López Hernández	Estilos CSS	NULL	Pendiente
+Ana	Martínez Ruiz	Estilos CSS	NULL	Pendiente
+Carlos	Ramírez Torres	Estilos CSS	NULL	Pendiente
+alejandro	saldaña cepeda	Programación Web	NULL	Pendiente
+alejandro	saldaña cepeda	Estilos CSS	NULL	Pendiente
