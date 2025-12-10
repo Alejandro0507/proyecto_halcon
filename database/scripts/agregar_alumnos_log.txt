@@ -1,0 +1,9 @@
+Resultado
+Alumnos agregados correctamente
+id_usuario	nombre	apellidos	email	rol
+2	Mar°a	L¢pez Hern†ndez	alumno@test.com	alumno
+3	Carlos	Ram√≠rez Torres	carlos@test.com	alumno
+4	Ana	Mart√≠nez Ruiz	ana@test.com	alumno
+5	Pedro	Gonz√°lez Luna	pedro@test.com	alumno
+6	Laura	S√°nchez Vega	laura@test.com	alumno
+7	Roberto	D√≠az Mendoza	roberto@test.com	alumno

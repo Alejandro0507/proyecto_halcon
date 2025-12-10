@@ -1,0 +1,8 @@
+id_usuario	nombre	apellidos	email
+1	Juan	Pérez García	docente@test.com
+2	María	López Hernández	alumno@test.com
+3	Carlos	Ramírez Torres	carlos@test.com
+4	Ana	Martínez Ruiz	ana@test.com
+5	Pedro	González Luna	pedro@test.com
+6	Laura	Sánchez Vega	laura@test.com
+7	Roberto	Díaz Mendoza	roberto@test.com
